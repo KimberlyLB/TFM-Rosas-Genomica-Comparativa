@@ -1,0 +1,7 @@
+id	resource	version	GDR_record	genome_fasta	gff3	cds_fasta	protein_fasta	source_url	sha256_genome
+HapOB	Rosa chinensis HapOB	v1.0	species/rosa/chinensis/genome_v1.0						
+Old_Blush	Rosa chinensis Old Blush	v2.0.a1	analysis/282						
+BT	Rosa wichuraiana Basye's Thornless	v1.0	analysis/13087667						
+R_multiflora	Rosa multiflora	RMU_r2.0	analysis/266						
+R_rugosa	Rosa rugosa	v1.0	analysis/11775539						
+F_vesca	Fragaria vesca	v4.0.a1							

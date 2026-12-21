@@ -1,0 +1,8 @@
+{
+  "assembly": {"min_fragment_bp": 500, "split_N_run": 10},
+  "busco": {"version_reported": "5.8.2", "lineage": "eudicots_odb10", "mode": "genome", "predictor": "MetaEuk", "max_ambiguous_fraction": 0.01},
+  "alignment": {"mafft_version_reported": "7.526", "max_gap_fraction": 0.2, "occupancy": [0.9, 0.8], "min_columns": 300, "min_loci": 100, "min_length_ratio": 0.7, "max_length_ratio": 1.3},
+  "tree": {"iqtree_version_reported": "2.3.6", "model": "MFP+MERGE", "ufboot": 1000, "sh_alrt": 1000, "seed": 20261102, "scf_quartets": 100, "outgroup": "F_vesca"},
+  "genomic_sites_pending": {"identity_pct": [90, 95, 97], "min_block_bp": 1000, "correspondence": "one-to-one", "variable_biallelic_only": true, "asc": true},
+  "blastp": {"evalue": 0.00001, "identity_pct": 60, "coverage_each_pct": 70, "sensitivity_identity_pct": [50, 70], "sensitivity_coverage_pct": [60, 80]}
+}

@@ -1,0 +1,4 @@
+target	cds_evaluable	cds_base_differences	aa_conserved_differences	aa_change_differences	flank_evaluable	flank_base_differences
+BT	477	3	3	0	942	10
+R_multiflora	468	6	6	0	889	11
+R_rugosa	477	8	4	4	985	17
